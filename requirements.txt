@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+requests
+gradio>=6,<7
+pypdf
+pypdfium2
